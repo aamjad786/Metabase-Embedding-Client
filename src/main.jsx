@@ -12,7 +12,7 @@ const dashboardId = Number(import.meta.env.VITE_METABASE_DASHBOARD_ID || "1");
 
 const metabaseSecretKey =
   import.meta.env.VITE_METABASE_SECRET_KEY ||
-  "c5ceb50ab21c894807de188276b594608bfb8c78791908f38bed8e62e192b5b6";
+  "858688b7fa1ea8498eaf761656045002260b45824dda9cd407ccd3db7d7bc20f";
 
 function defineMetabaseConfig(config) {
   window.metabaseConfig = config;
